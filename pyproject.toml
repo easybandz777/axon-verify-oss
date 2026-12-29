@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "axon-verify-oss"
+version = "0.1.0"
+description = "Open-source 0-ULP evaluation determinism auditor, Inspect-AI transcript drift verifier, and CNSA 2.0 (ML-DSA-87 + Ed25519) detached attestation kit."
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  {name = "William Tyler Beltz", email = "beltz@quantlabusa.dev"},
+]
+keywords = [
+  "ai-safety",
+  "determinism",
+  "floating-point",
+  "ulp",
+  "attestation",
+  "post-quantum",
+  "ml-dsa-87",
+  "cnsa-2.0",
+  "evaluation",
+  "reproducibility",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Security :: Cryptography",
+]
+dependencies = [
+  "numpy>=1.24,<3.0",
+]
+
+[project.optional-dependencies]
+pq = [
+  "dilithium-py>=1.1.0",
+]
+torch = [
+  "torch>=2.2.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "dilithium-py>=1.1.0",
+]
+
+[project.scripts]
+axon-verify = "axon_verify.cli:main"
+
+[project.urls]
+Homepage = "https://quantlabusa.dev"
+Documentation = "https://quantlabusa.dev/products"
+Repository = "https://github.com/easybandz777/axon-verify-oss"
+Issues = "https://github.com/easybandz777/axon-verify-oss/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
