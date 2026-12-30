@@ -25,3 +25,24 @@ def test_multigpu_sweep_cpu_smoke_and_cnsa_signing(tmp_path: Path) -> None:
     assert (out_dir / "VERIFICATION_REPORT.md").is_file()
     assert (out_dir / "SHA256SUMS").is_file()
     assert (out_dir / "verification_receipt.json.axon.sig.json").is_file()
+
+
+def test_committed_aws_4x_l4_signed_receipt_verifies_offline() -> None:
+    from axon_verify.receipt import check_receipt_dir
+
+    bundle = (
+        Path(__file__).resolve().parents[1]
+        / "benchmarks"
+        / "aws_multigpu_20261230"
+        / "g6_12xlarge_4x_l4"
+    )
+    res = check_receipt_dir(
+        bundle,
+        pub_dir=bundle / "keys",
+        key_name="axon_multigpu",
+        require_signature=True,
+    )
+    assert res["verified"] is True
+    assert res["signature_verification"]["ml_dsa_87_ok"] is True
+    assert res["signature_verification"]["ed25519_ok"] is True
+    assert res["signature_verification"]["sha256_ok"] is True

@@ -123,6 +123,31 @@ pytest -v
 
 ---
 
+## Verified Physical Multi-GPU Evidence (`4× NVIDIA L4`, AWS `g6.12xlarge`)
+
+Committed under [`benchmarks/aws_multigpu_20261230/g6_12xlarge_4x_l4/`](benchmarks/aws_multigpu_20261230/g6_12xlarge_4x_l4/) is a real, CNSA 2.0-signed (`ML-DSA-87` + `Ed25519` + `SHA-256`) multi-GPU sweep captured on an AWS **`g6.12xlarge` (`4× NVIDIA L4`, 96 GB total VRAM, Driver `580.126.09`, PyTorch `2.7`)** with `torch.use_deterministic_algorithms(True)` enabled:
+
+| Test (`4096×4096` GEMM / `TP` Reduction) | Exact Bit Parity | Max ULP Drift | SHA-256 Parity |
+|---|---:|---:|:---:|
+| PyTorch `deterministic=True`, `float32` (`B=1` vs `B=4..32`) | < 100% | **`22,528 ULP`** | ❌ Drifted |
+| PyTorch `deterministic=True`, `float16` (`B=1` vs `B=4..32`) | < 100% | **`14 ULP`** | ❌ Drifted |
+| PyTorch `deterministic=True`, `bfloat16` (`B=1` vs `B=4..32`) | < 100% | **`65,536 ULP`** | ❌ Drifted |
+| Multi-GPU `TP=2` vs `TP=1` (`B=1`, `float32`, 2× L4) | **`5.91%`** | **`29,184 ULP`** | ❌ Drifted |
+| Multi-GPU `TP=4` vs `TP=1` (`B=1`, `float32`, 4× L4) | **`5.96%`** | **`20,480 ULP`** | ❌ Drifted |
+| Multi-GPU `TP=4` Forward vs Reverse Reduction Order (`float32`) | **`60.25%`** | **`256 ULP`** | ❌ Drifted |
+| **`axon-verify-oss` Canonical Pairwise-Tree FP32 Reference** | **`100.00%`** | **`0 ULP`** | ✅ Exact |
+
+Verify the signed physical-GPU receipt bundle offline in one command (also verified automatically in CI):
+
+```bash
+axon-verify check-receipt benchmarks/aws_multigpu_20261230/g6_12xlarge_4x_l4 \
+  --pub-dir benchmarks/aws_multigpu_20261230/g6_12xlarge_4x_l4/keys \
+  --key-name axon_multigpu \
+  --require-signature
+```
+
+---
+
 ## License & Attribution
 
 Licensed under the **Apache License, Version 2.0** — see [LICENSE](LICENSE).

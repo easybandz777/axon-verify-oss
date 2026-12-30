@@ -1,0 +1,749 @@
+{
+  "audit_type": "multigpu_determinism_sweep",
+  "badge": "DRIFT DETECTED / NON-DETERMINISTIC",
+  "passed": true,
+  "payload": {
+    "canonical_reference": {
+      "all_zero_ulp": true,
+      "attn_b1_sha256": "10472f5b1ac819e1e455af07b90b69320e6bb382227af86dfbe0f2e85ecd7c06",
+      "attn_checks": [
+        {
+          "batch_size": 4,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 8,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 16,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 32,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        }
+      ],
+      "gemm_b1_sha256": "c25d9c4331d6f05185496af7b622f9a02262281d1d560724140f5261b1c55913",
+      "gemm_checks": [
+        {
+          "batch_size": 4,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 8,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 16,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        },
+        {
+          "batch_size": 32,
+          "dtype": "float32",
+          "exact_bits_pct": 100.0,
+          "linf": 0.0,
+          "max_ulp": 0,
+          "mean_ulp": 0.0,
+          "nonfinite": false,
+          "sha256_equal": true
+        }
+      ]
+    },
+    "cuda_sweeps": {
+      "single_gpu": {
+        "default_false": {
+          "bfloat16": {
+            "attn_b1_sha256": "442e165d653c332f0666e1d890cac5826f95ac2a3d20e9b2fe43ec5b3140b7bd",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "5f2047f4592baab782c3edc1b0b9cbd8e9a5277f551357deb946800885102423",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 65536
+          },
+          "float16": {
+            "attn_b1_sha256": "9181b72baec3f560107bb0a7e5b4dfb8b5cef91fe042a462bd04af2989c6d825",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "b3693518cf7fdb84b83a2fb27e224f28c1c02c50af9b2c1b104c432fcfc8c8c8",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 14
+          },
+          "float32": {
+            "attn_b1_sha256": "62a60a86f49f24cd37801df31c11e864b1ef7403b7ee41aa2e9d548a39ed9dfe",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "a740d99373980c7bbf5d30b48e1a6be9312aaac28a96f9d48ec6344acf3af4dc",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 5.688477,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 40.908203125,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 4.492188,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 42.176025390625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 4.492188,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 42.176025390625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 3.662109,
+                "linf": 0.00018310546875,
+                "max_ulp": 22528,
+                "mean_ulp": 44.428955078125,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 22528
+          }
+        },
+        "deterministic_true": {
+          "bfloat16": {
+            "attn_b1_sha256": "442e165d653c332f0666e1d890cac5826f95ac2a3d20e9b2fe43ec5b3140b7bd",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "5f2047f4592baab782c3edc1b0b9cbd8e9a5277f551357deb946800885102423",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 99.804688,
+                "linf": 1.0,
+                "max_ulp": 65536,
+                "mean_ulp": 128.0,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 65536
+          },
+          "float16": {
+            "attn_b1_sha256": "9181b72baec3f560107bb0a7e5b4dfb8b5cef91fe042a462bd04af2989c6d825",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float16",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "b3693518cf7fdb84b83a2fb27e224f28c1c02c50af9b2c1b104c432fcfc8c8c8",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float16",
+                "exact_bits_pct": 97.753906,
+                "linf": 0.125,
+                "max_ulp": 14,
+                "mean_ulp": 0.029541015625,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 14
+          },
+          "float32": {
+            "attn_b1_sha256": "62a60a86f49f24cd37801df31c11e864b1ef7403b7ee41aa2e9d548a39ed9dfe",
+            "attn_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 100.0,
+                "linf": 0.0,
+                "max_ulp": 0,
+                "mean_ulp": 0.0,
+                "nonfinite": false,
+                "sha256_equal": true
+              }
+            ],
+            "gemm_b1_sha256": "a740d99373980c7bbf5d30b48e1a6be9312aaac28a96f9d48ec6344acf3af4dc",
+            "gemm_checks": [
+              {
+                "batch_size": 4,
+                "dtype": "float32",
+                "exact_bits_pct": 5.688477,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 40.908203125,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 8,
+                "dtype": "float32",
+                "exact_bits_pct": 4.492188,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 42.176025390625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 16,
+                "dtype": "float32",
+                "exact_bits_pct": 4.492188,
+                "linf": 0.000179290771484375,
+                "max_ulp": 16384,
+                "mean_ulp": 42.176025390625,
+                "nonfinite": false,
+                "sha256_equal": false
+              },
+              {
+                "batch_size": 32,
+                "dtype": "float32",
+                "exact_bits_pct": 3.662109,
+                "linf": 0.00018310546875,
+                "max_ulp": 22528,
+                "mean_ulp": 44.428955078125,
+                "nonfinite": false,
+                "sha256_equal": false
+              }
+            ],
+            "max_ulp_attn": 0,
+            "max_ulp_gemm": 22528
+          }
+        }
+      },
+      "tensor_parallel": {
+        "gpu_count": 4,
+        "tp_degrees": {
+          "tp_2": {
+            "tp_fwd_vs_rev_reduction": {
+              "dtype": "float32",
+              "exact_bits_pct": 100.0,
+              "linf": 0.0,
+              "max_ulp": 0,
+              "mean_ulp": 0.0,
+              "nonfinite": false,
+              "sha256_equal": true
+            },
+            "tp_vs_tp1_b1": {
+              "dtype": "float32",
+              "exact_bits_pct": 5.908203,
+              "linf": 0.000152587890625,
+              "max_ulp": 29184,
+              "mean_ulp": 38.75048828125,
+              "nonfinite": false,
+              "sha256_equal": false
+            }
+          },
+          "tp_4": {
+            "tp_fwd_vs_rev_reduction": {
+              "dtype": "float32",
+              "exact_bits_pct": 60.253906,
+              "linf": 1.52587890625e-05,
+              "max_ulp": 256,
+              "mean_ulp": 1.255126953125,
+              "nonfinite": false,
+              "sha256_equal": false
+            },
+            "tp_vs_tp1_b1": {
+              "dtype": "float32",
+              "exact_bits_pct": 5.957031,
+              "linf": 0.0001678466796875,
+              "max_ulp": 20480,
+              "mean_ulp": 36.806884765625,
+              "nonfinite": false,
+              "sha256_equal": false
+            }
+          }
+        }
+      }
+    },
+    "hardware": {
+      "cuda_available": true,
+      "cuda_version": "12.8",
+      "gpu_count": 4,
+      "gpus": [
+        {
+          "index": 0,
+          "major": 8,
+          "minor": 9,
+          "multi_processor_count": 58,
+          "name": "NVIDIA L4",
+          "total_memory_gb": 22.03
+        },
+        {
+          "index": 1,
+          "major": 8,
+          "minor": 9,
+          "multi_processor_count": 58,
+          "name": "NVIDIA L4",
+          "total_memory_gb": 22.03
+        },
+        {
+          "index": 2,
+          "major": 8,
+          "minor": 9,
+          "multi_processor_count": 58,
+          "name": "NVIDIA L4",
+          "total_memory_gb": 22.03
+        },
+        {
+          "index": 3,
+          "major": 8,
+          "minor": 9,
+          "multi_processor_count": 58,
+          "name": "NVIDIA L4",
+          "total_memory_gb": 22.03
+        }
+      ],
+      "machine": "x86_64",
+      "numpy": "2.4.4",
+      "platform": "Linux-6.8.0-1052-aws-x86_64-with-glibc2.35",
+      "python": "3.12.10",
+      "torch_version": "2.7.0+cu128"
+    }
+  },
+  "schema": "axon.verify_oss_receipt/1",
+  "summary": {
+    "canonical_reference_zero_ulp": true,
+    "cuda_available": true,
+    "elapsed_seconds": 8.53,
+    "gpu_count": 4,
+    "gpu_models": [
+      "NVIDIA L4",
+      "NVIDIA L4",
+      "NVIDIA L4",
+      "NVIDIA L4"
+    ],
+    "pytorch_deterministic_drift_detected": true,
+    "pytorch_deterministic_max_ulp": 65536
+  },
+  "utc_timestamp": "2026-12-30T10:30:53.413528+00:00"
+}
